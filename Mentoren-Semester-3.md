@@ -18,3 +18,25 @@ Ook heb ik @rayhana7 feedback gegeven op haar CSS, dat staat in [deze issue](htt
 > Minimale font-size moet 16px zijn voor leesbaarheid, maar daar leer je meer over in sprint 3 :)
 
 @m1riale was een tijdje niet op school dus heb ik haar mondeling uitgelegd wat toegankelijkheid is en uitgelegd hoe `@media (prefers-color-scheme)` werkt. Maar deze gaat ze later toepassen wanneer ze wat werk heeft staan
+
+# Woensdag 28-10-2026
+1. Je bent een keer per twee weken aanwezig op het afgesproken moment
+> Tekort ---------------------------- Teveel
+
+2. Je stapt actief op eerstejaars studenten af om ze te helpen
+> Tekort ---------------------------- Teveel
+
+3. Je luistert, vat samen en vraagt door bij het helpen van studenten
+> Tekort ---------------------------- Teveel
+
+4. Je bereidt de workshops voor en helpt de studenten bij de opdracht die ze krijgen
+> Tekort ---------------------------- Teveel
+
+5. Je beantwoordt vragen over HTML, CSS en JS
+> Tekort ---------------------------- Teveel
+
+6. Je doet code & design reviews op leertaken en geeft feedback in issues van eerstejaars
+> Tekort ---------------------------- Teveel
+
+7. Je houdt de squad leader van jaar 1 op de hoogte van de vorderingen van eerstejaars studenten die je begeleidt
+> Tekort ---------------------------- Teveel
