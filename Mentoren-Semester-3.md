@@ -63,3 +63,9 @@ Ook heb ik @rayhana7 feedback gegeven op haar CSS, dat staat in [deze issue](htt
 
 7. Je houdt de squad leader van jaar 1 op de hoogte van de vorderingen van eerstejaars studenten die je begeleidt
 > Tekort -----------------|----------- Teveel
+
+# Maandag 09-11-2026
+
+# Maandag 23-11-2026
+
+# Maandag 07-12-2026
