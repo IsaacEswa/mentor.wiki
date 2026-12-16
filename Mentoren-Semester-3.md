@@ -65,7 +65,11 @@ Ook heb ik @rayhana7 feedback gegeven op haar CSS, dat staat in [deze issue](htt
 > Tekort -----------------|----------- Teveel
 
 # Maandag 09-11-2026
+ziek :(
 
 # Maandag 23-11-2026
+Ik heb vandaag feedback gegeven op het team van Noey, Mika en Younes. [Bekijk issue](https://github.com/mikahartono007/look-and-feel-styleguide/issues/29#issuecomment-7160700360)
+
+Ik heb feedback gegeven op hun HTML en CSS. Ik heb dit gedaan door eerst iets positiefs te zeggen en daarna puntjes feedback, ik heb hun code bijgevoegd voor meer context en duidelijkheid. Ik heb gedacht aan de zone of proximal development. Ik heb ook bronnen vermeld zodat ze niet alleen doen wat ik zeg maar dat ze er ook echt van leren en er over gaan nadenken.
 
 # Maandag 07-12-2026
